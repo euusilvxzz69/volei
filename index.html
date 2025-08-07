@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vôlei Iniciante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="loginContainer">
+    <h1>🏐 Portal Vôlei Iniciante</h1>
+    <p class="sub">Acesse o conteúdo exclusivo para aprender do zero!</p>
+    <input type="text" id="username" placeholder="Usuário" />
+    <input type="password" id="password" placeholder="Senha" />
+    <button onclick="login()">Entrar</button>
+    <p class="error" id="error"></p>
+  </div>
+
+  <div class="container hidden" id="mainContent">
+    <h1>🏐 Bem-vindo(a) ao Mundo do Vôlei!</h1>
+    <p class="welcome">Aqui você vai aprender as regras, fundamentos, posições e dicas para começar sua jornada no vôlei.</p>
+    
+    <div class="content-box">
+      <h2>📌 Fundamentos Básicos</h2>
+      <ul>
+        <li>Saque</li>
+        <li>Recepção</li>
+        <li>Toque</li>
+        <li>Bloqueio</li>
+        <li>Ataque</li>
+      </ul>
+    </div>
+
+    <div class="content-box">
+      <h2>🎯 Dicas para Iniciantes</h2>
+      <ul>
+        <li>Use roupas leves e tênis adequados</li>
+        <li>Pratique passe e saque todo dia</li>
+        <li>Assista jogos para entender posições</li>
+        <li>Treine com amigos para evoluir</li>
+      </ul>
+    </div>
+
+    <button class="logout" onclick="logout()">Sair</button>
+  </div>
+
+  <script>
+    const USER = "voleiefg";
+    const PASS = "volei2025";
+
+    function login() {
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+      const error = document.getElementById("error");
+
+      if (username === USER && password === PASS) {
+        document.getElementById("loginContainer").classList.add("hidden");
+        document.getElementById("mainContent").classList.remove("hidden");
+        error.textContent = "";
+      } else {
+        error.textContent = "Usuário ou senha inválidos!";
+      }
+    }
+
+    function logout() {
+      document.getElementById("username").value = "";
+      document.getElementById("password").value = "";
+      document.getElementById("loginContainer").classList.remove("hidden");
+      document.getElementById("mainContent").classList.add("hidden");
+    }
+  </script>
+</body>
+</html>

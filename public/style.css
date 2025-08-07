@@ -1,0 +1,143 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0a0a0a, #1a001a);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Containers */
+.container {
+  background-color: #111;
+  border: 2px solid #9d00ff;
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 0 25px #9d00ff88;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Títulos */
+h1 {
+  font-size: 26px;
+  color: #c77dff;
+  margin-bottom: 10px;
+}
+
+.sub {
+  font-size: 15px;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: #222;
+  color: #c77dff;
+  border: 2px solid #6a00ff55;
+}
+
+input:focus {
+  outline: none;
+  border-color: #c77dff;
+  box-shadow: 0 0 8px #c77dff;
+}
+
+/* Botões */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background-color: #9d00ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #9d00ff55;
+}
+
+button:hover {
+  background-color: #b200ff;
+  box-shadow: 0 0 15px #c77dff;
+}
+
+.logout {
+  background-color: #ff0055;
+  margin-top: 25px;
+}
+
+.logout:hover {
+  background-color: #ff3380;
+}
+
+/* Conteúdo */
+.welcome {
+  margin: 15px 0;
+  color: #ccc;
+}
+
+.content-box {
+  background-color: #1a1a1a;
+  border-left: 4px solid #9d00ff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.content-box h2 {
+  color: #c77dff;
+  margin-bottom: 10px;
+}
+
+.content-box ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.content-box li {
+  margin-bottom: 6px;
+}
+
+/* Erro */
+.error {
+  color: #ff4d4d;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
